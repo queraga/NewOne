@@ -1,0 +1,16 @@
+  276  git commit -m "Update README.md and .gitignore"
+  277  git status
+  278  git push -u origin feature
+  279  git remote set-url origin git@github.com:queraga/NewOne.git
+  280  git remote -v
+  281  git push -u origin feature
+  282  git status
+  283  git commit --amend
+  284  git switch main
+  285  git branch -a
+  286  git switch -c main
+  287  git status
+  288  git branch
+  289  git merge feature
+  290  touch history.txt
+  291  ls -la
